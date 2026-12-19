@@ -9,6 +9,15 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## 🧾 Program
 
+```python
+print('T')
+print('a')
+```
+
 ## Output
 
+![Output](./outputs/character_literals.png)
+
 ## Result
+
+Thus, the Python program to print the character literals `'T'` and `'a'` was executed successfully and the output was verified.
